@@ -1,0 +1,12 @@
+{
+  "uuid": "ondas@victorhumberto01.github.io",
+  "name": "Ondas",
+  "description": "Media in the panel with real audio waves and a libadwaita-style player.",
+  "url": "https://github.com/VictorHumberto01/ondas",
+  "shell-version": [
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.ondas",
+  "version-name": "1.1",
+  "gettext-domain": "ondas"
+}

@@ -1,0 +1,56 @@
+/* Cápsula na barra */
+.ondas-pill {
+  background-color: rgba(128, 128, 128, 0.3);
+  border-radius: 999px;
+  padding: 3px 10px 3px 4px;
+  spacing: 8px;
+}
+.ondas-pill-cover {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+}
+.ondas-pill-title { max-width: 160px; font-weight: normal; }
+.ondas-waveform { width: 22px; height: 16px; }
+
+/* Player */
+.ondas-player { width: 336px; padding: 6px; spacing: 12px; }
+.ondas-header { border-radius: 14px; padding: 6px; transition-duration: 150ms; }
+.ondas-header:hover, .ondas-header:focus { background-color: st-transparentize(-st-accent-color, 0.85); }
+.ondas-header-content { spacing: 12px; }
+.ondas-cover {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+  background-color: rgba(128, 128, 128, 0.2);
+}
+.ondas-texts { spacing: 2px; }
+.ondas-app { font-size: 0.82em; color: st-transparentize(-st-accent-color, 0); }
+.ondas-title { font-weight: bold; font-size: 1.1em; }
+.ondas-waveform-large { width: 30px; height: 24px; color: -st-accent-color; }
+
+.ondas-progress { padding: 0 6px; spacing: 4px; }
+.ondas-time { font-size: 0.82em; font-feature-settings: "tnum"; }
+
+.ondas-controls { spacing: 10px; }
+.ondas-button {
+  border-radius: 999px;
+  padding: 10px;
+  transition-duration: 150ms;
+}
+.ondas-button StIcon { icon-size: 16px; }
+.ondas-button:hover, .ondas-button:focus { background-color: rgba(128, 128, 128, 0.25); }
+.ondas-button:active { background-color: rgba(128, 128, 128, 0.4); }
+.ondas-button:insensitive { color: rgba(128, 128, 128, 0.6); }
+.ondas-skip { background-color: rgba(128, 128, 128, 0.15); }
+.ondas-play { background-color: -st-accent-color; color: -st-accent-fg-color; padding: 14px; }
+.ondas-play StIcon { icon-size: 20px; }
+.ondas-play:hover, .ondas-play:focus { background-color: st-lighten(-st-accent-color, 6%); }
+.ondas-play:active { background-color: st-darken(-st-accent-color, 6%); }
+.ondas-toggle:checked { background-color: st-transparentize(-st-accent-color, 0.7); }
+
+.ondas-others { spacing: 2px; }
+.ondas-row { border-radius: 10px; padding: 8px 10px; transition-duration: 150ms; background-color: rgba(128, 128, 128, 0.12); }
+.ondas-row:hover, .ondas-row:focus { background-color: rgba(128, 128, 128, 0.25); }
+.ondas-row-content { spacing: 10px; }
+.ondas-row-icon, .ondas-row-state { icon-size: 16px; }

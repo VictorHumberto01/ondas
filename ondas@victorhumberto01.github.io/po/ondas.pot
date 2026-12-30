@@ -1,0 +1,105 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 15:52-0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: extension.js:17 lib/mpris.js:127
+msgid "Media"
+msgstr ""
+
+#: extension.js:66
+#, javascript-format
+msgid "Media: %s"
+msgstr ""
+
+#: lib/playerView.js:114
+msgid "Track position"
+msgstr ""
+
+#: lib/playerView.js:155
+msgid "Shuffle"
+msgstr ""
+
+#: lib/playerView.js:157
+msgid "Previous"
+msgstr ""
+
+#: lib/playerView.js:159 lib/playerView.js:207
+msgid "Play"
+msgstr ""
+
+#: lib/playerView.js:161
+msgid "Next"
+msgstr ""
+
+#: lib/playerView.js:163
+msgid "Repeat"
+msgstr ""
+
+#: lib/playerView.js:203
+#, javascript-format
+msgid "Open %s: %s"
+msgstr ""
+
+#: lib/playerView.js:207
+msgid "Pause"
+msgstr ""
+
+#: lib/playerView.js:258
+#, javascript-format
+msgid "Control %s: %s"
+msgstr ""
+
+#: prefs.js:9
+msgid "Left"
+msgstr ""
+
+#: prefs.js:9
+msgid "Center"
+msgstr ""
+
+#: prefs.js:9
+msgid "Right"
+msgstr ""
+
+#: prefs.js:11
+msgid "Panel"
+msgstr ""
+
+#: prefs.js:14
+msgid "Position"
+msgstr ""
+
+#: prefs.js:15
+msgid "Area of the panel where the pill appears"
+msgstr ""
+
+#: prefs.js:24
+msgid "Show track title"
+msgstr ""
+
+#: prefs.js:24
+msgid "Displays the title between the cover and the waves"
+msgstr ""
+
+#: prefs.js:25
+msgid "Hide when paused"
+msgstr ""
+
+#: prefs.js:25
+msgid "The pill only appears while something is playing"
+msgstr ""

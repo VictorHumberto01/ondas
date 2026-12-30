@@ -1,0 +1,104 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the ondas package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ondas\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 15:52-0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: extension.js:17 lib/mpris.js:127
+msgid "Media"
+msgstr "Mídia"
+
+#: extension.js:66
+#, javascript-format
+msgid "Media: %s"
+msgstr "Mídia: %s"
+
+#: lib/playerView.js:114
+msgid "Track position"
+msgstr "Posição da música"
+
+#: lib/playerView.js:155
+msgid "Shuffle"
+msgstr "Ordem aleatória"
+
+#: lib/playerView.js:157
+msgid "Previous"
+msgstr "Anterior"
+
+#: lib/playerView.js:159 lib/playerView.js:207
+msgid "Play"
+msgstr "Tocar"
+
+#: lib/playerView.js:161
+msgid "Next"
+msgstr "Próxima"
+
+#: lib/playerView.js:163
+msgid "Repeat"
+msgstr "Repetir"
+
+#: lib/playerView.js:203
+#, javascript-format
+msgid "Open %s: %s"
+msgstr "Abrir %s: %s"
+
+#: lib/playerView.js:207
+msgid "Pause"
+msgstr "Pausar"
+
+#: lib/playerView.js:258
+#, javascript-format
+msgid "Control %s: %s"
+msgstr "Controlar %s: %s"
+
+#: prefs.js:9
+msgid "Left"
+msgstr "Esquerda"
+
+#: prefs.js:9
+msgid "Center"
+msgstr "Centro"
+
+#: prefs.js:9
+msgid "Right"
+msgstr "Direita"
+
+#: prefs.js:11
+msgid "Panel"
+msgstr "Barra"
+
+#: prefs.js:14
+msgid "Position"
+msgstr "Posição"
+
+#: prefs.js:15
+msgid "Area of the panel where the pill appears"
+msgstr "Área da barra onde a cápsula aparece"
+
+#: prefs.js:24
+msgid "Show track title"
+msgstr "Mostrar o nome da música"
+
+#: prefs.js:24
+msgid "Displays the title between the cover and the waves"
+msgstr "Exibe o título entre a capa e as ondas"
+
+#: prefs.js:25
+msgid "Hide when paused"
+msgstr "Esconder quando pausado"
+
+#: prefs.js:25
+msgid "The pill only appears while something is playing"
+msgstr "A cápsula só aparece enquanto algo toca"

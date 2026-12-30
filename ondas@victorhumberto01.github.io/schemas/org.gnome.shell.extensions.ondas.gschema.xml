@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <enum id="org.gnome.shell.extensions.ondas.box">
+    <value nick="left" value="0"/>
+    <value nick="center" value="1"/>
+    <value nick="right" value="2"/>
+  </enum>
+  <schema id="org.gnome.shell.extensions.ondas" path="/org/gnome/shell/extensions/ondas/">
+    <key name="panel-box" enum="org.gnome.shell.extensions.ondas.box">
+      <default>'right'</default>
+      <summary>Area of the panel where the pill appears</summary>
+    </key>
+    <key name="show-title" type="b">
+      <default>false</default>
+      <summary>Show the track title in the panel</summary>
+    </key>
+    <key name="hide-when-paused" type="b">
+      <default>false</default>
+      <summary>Hide the pill when nothing is playing</summary>
+    </key>
+  </schema>
+</schemalist>
